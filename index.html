@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آموزش Git & GitHub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">
+          <span class="logo__icon">&lt;/&gt;</span>
+          <span class="logo__text">GitLearn</span>
+        </div>
+        <nav class="nav">
+          <a href="#features" class="nav__link">ویژگی‌ها</a>
+          <a href="#commands" class="nav__link">دستورات</a>
+          <a href="#cta" class="nav__link nav__link--cta">شروع کن</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">
+          Git و GitHub رو <span class="highlight">حرفه‌ای</span> یاد بگیر
+        </h1>
+        <p class="hero__subtitle">
+          یه پروژه‌ی واقعی، یه مسیر یادگیری تمیز. از اولین commit تا اولین pull
+          request.
+        </p>
+        <div class="hero__actions">
+          <button class="btn btn--primary" id="startBtn">شروع یادگیری</button>
+          <a href="#commands" class="btn btn--ghost">مشاهده دستورات</a>
+        </div>
+        <p class="hero__status" id="statusText">آماده برای شروع...</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">چرا این پروژه؟</h2>
+        <div class="features__grid">
+          <article class="card">
+            <div class="card__icon">🌿</div>
+            <h3 class="card__title">Branching واقعی</h3>
+            <p class="card__text">
+              با ساخت branchهای واقعی، مفهوم کار تیمی رو تمرین کن.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📝</div>
+            <h3 class="card__title">Commit تمیز</h3>
+            <p class="card__text">
+              یاد بگیر چطور پیام commit حرفه‌ای و معنادار بنویسی.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🚀</div>
+            <h3 class="card__title">Workflow حرفه‌ای</h3>
+            <p class="card__text">
+              از fork تا pull request، دقیقاً مثل پروژه‌های واقعی.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commands -->
+    <section class="commands" id="commands">
+      <div class="container">
+        <h2 class="section-title">دستورات پرکاربرد</h2>
+        <ul class="commands__list" id="commandsList">
+          <li class="command">
+            <code class="command__code">git init</code>
+            <span class="command__desc">ساخت مخزن جدید</span>
+          </li>
+          <li class="command">
+            <code class="command__code">git add .</code>
+            <span class="command__desc">اضافه کردن تغییرات</span>
+          </li>
+          <li class="command">
+            <code class="command__code">git commit -m "msg"</code>
+            <span class="command__desc">ثبت تغییرات</span>
+          </li>
+          <li class="command">
+            <code class="command__code">git push</code>
+            <span class="command__desc">ارسال به ریموت</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="cta">
+      <div class="container cta__inner">
+        <h2 class="cta__title">آماده‌ای اولین commit رو بزنی؟</h2>
+        <p class="cta__text">
+          همین حالا شروع کن و مسیر یادگیری Git رو تمیز نگه دار.
+        </p>
+        <button class="btn btn--primary" id="ctaBtn">شروع کن 🚀</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>ساخته‌شده برای یادگیری Git & GitHub ❤️</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
